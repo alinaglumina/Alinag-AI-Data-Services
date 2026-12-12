@@ -1,0 +1,5 @@
+import type { Metadata } from "next";
+export const metadata: Metadata = { title: "Privacy Notice" };
+export default function PrivacyPage() {
+  return <section className="section container narrow-copy"><span className="eyebrow">WEBSITE INFORMATION</span><h1>Privacy notice</h1><p>This starter website collects information submitted through the Request a Pilot form, including company, contact, business email, service interest, dataset size and project description. Once email delivery is configured, those details are sent to the business contact address configured by the site operator.</p><p>Do not submit sensitive personal information, confidential datasets, medical records, credentials or regulated data through this form. The business owner must review and replace this draft with a legally appropriate privacy notice, retention policy and contact details before launch.</p><p>Enquiries should only be retained for as long as needed to respond and manage the business relationship, subject to applicable law and the company’s final policy.</p></section>;
+}
